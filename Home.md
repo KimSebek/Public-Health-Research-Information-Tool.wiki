@@ -6,7 +6,7 @@ The basic steps to using this tool in MS SQL are:
 1. Get an MS SQL database to which you have write priveledges.
 2. Review the database schema diagrams, data dictionary, and notes on database structure (see the wiki).
 3. Run the SQL code in this repo to create the standardized tables in your database.  Be sure to edit the code to include the name of your database.
-4. Use the Jupyter notebook provided to query NCBI databases. Please read through the notebook carefully, there are a few places where users need to define search terms and whatnot. We have noted this in comments in the code. 
+4. Use the Jupyter notebook provided to query NCBI databases. Be sure to define your search terms, email address, database name, and other variables at the beginning of the notebook. The rest of the notebook should run without edits. Note: please be sure not to increase the "chunk" parameters set on the querying functions. These comply with the querying and return limits set by NCBI. Also, NCBI asks that you not submit more than 3 query URLs per second. It is unlikely that use of this tool would ever permit you to exceed that, since one query submission will only generate one URL (that will typically take several minutes to execute).  However, please be aware of this additional limitation on NCBI database querying. For more information on limitations to querying from Pubmed and other NCBI databases, please refer to the API documentation: https://www.ncbi.nlm.nih.gov/books/NBK25501/. 
 
 We will share instructions and code for using the database in MS Access in the near future. 
 
