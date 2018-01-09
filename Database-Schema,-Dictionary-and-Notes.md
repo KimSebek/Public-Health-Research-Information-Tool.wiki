@@ -51,11 +51,7 @@ Stores the abstract text.  In cases where abstracts are structured (e.g., they h
 **DataPull_Keyword** <br>
 [AssociatedID] - ID of the document. <br>
 [KeywordValue] - for Pubmed articles, this field only stores MeSH terms the article was tagged with (one row per term of the article). User can add tagging using this table in two ways: 1. use generic category fields to "roll up" keywords to meaningful user-defined categories; or, 2. add rows with additional keywords and use category fields to further roll up to categories. <br>
-[Category1] - Rarely populated. If MeSH term in Pubmed has a category, it will store here. These fields were mostly created to enable user defined roll-ups. <br>
-[Category2]- Rarely populated. If MeSH term in Pubmed has a category, it will store here. These fields were mostly created to enable user defined roll-ups. <br>
-[Category3]- Rarely populated. If MeSH term in Pubmed has a category, it will store here. These fields were mostly created to enable user defined roll-ups. <br>
-[Category4]- Rarely populated. If MeSH term in Pubmed has a category, it will store here. These fields were mostly created to enable user defined roll-ups. <br>
-[Category5]- Rarely populated. If MeSH term in Pubmed has a category, it will store here. These fields were mostly created to enable user defined roll-ups. <br>
+[Category1] - [Category5] - Rarely populated. If MeSH term in Pubmed has a category, it will store here. These fields were mostly created to enable user defined roll-ups. <br>
 
 **DataPull_Title** <br>
 [AssociatedID] - ID of the document. <br>
