@@ -1,4 +1,4 @@
-Welcome to the Public-Health-Research-Information-Tool wiki!
+**Welcome to the Public-Health-Research-Information-Tool wiki!**
 
 This tool permits large-scale querying and collection of abstracts from the NCBI databases and auto-parses your query into a relational database.  You can use this tool to create a database in Access or MS SQL, and then query from the NCBI databases. The tool will automatically populate the tables in your database. 
 
