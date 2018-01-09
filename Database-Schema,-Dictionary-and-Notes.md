@@ -10,7 +10,7 @@ Stores one row per Pubmed ID returned from your query.  If the abstract is alrea
 **DataPull_Author Table**<br>
 Stores authors with associated article. <br> <br>
 **DataPull_Keyword**<br>
-Stores the MeSH terms from the associated article. Note: there are five generic category fields.  If the MeSH term is coded with a category (this is rarely the case), this data will autostore in category fields. Extra category fields were created primarily for the purpose of enabling user defined roll-up categories. <br> <br>
+Stores the MeSH terms from the associated article. Note: there are five generic category fields.  If the MeSH term is coded with a category (this is rarely the case), this data will autostore in category fields. Extra category fields were created primarily for the purpose of enabling user-defined roll-up categories. <br> <br>
 **DataPull_Title**<br>
 Stores the title and journal information with the associated article. <br> <br> 
 **DataPull_Text**<br>
@@ -20,11 +20,11 @@ Stores the abstract text.  In cases where abstracts are structured (e.g., they h
 **DataPull_ID Table**<br>
 [PullID] - ID of the datapull.  Must refer to this id to filter out the results from other database tables. <br>
 [PullDate] - Data of the datapull. <br>
-[PullName] - User defined pull name. <br>
-[PullQuery] - User defined query (i.e., what term / name was submitted to the API). <br>
+[PullName] - User-defined pull name. <br>
+[PullQuery] - User-defined query (i.e., what term / name was submitted to the API). <br>
 [PullType] - Pull type (keyword or author search). <br>
 [PullSource] - Source pulled from (usually this will be Pubmed, however, we are developing code to query other databases). <br>
-[PullBy] - User defined person querying the data. <br> <br>
+[PullBy] - User-defined person querying the data. <br> <br>
 **DataPull_Detail Table**<br>
 [PullID] - ID of the datapull. <br>
 [AssociatedID] - Usually, the PMID.  This is the ID associated with the article.  We tried to make this ID flexible to accommodate values that might come from other database and sources. <br>
