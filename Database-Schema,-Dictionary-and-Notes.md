@@ -1,4 +1,4 @@
-## # **Database Notes**
+## Database Notes
 
 The database is designed to capture, in a standardized way, select fields from Pubmed and other NCBI abstracts that would be most useful in "mining" research abstract text and observing trends in the literature.  This database was mostly designed with public health, policy, and social scientists in mind, to aide these types of professionals in conducting literature reviews, meta-analysis and other trend analysis and monitoring of published literature.  The metadata from a published abstract that is "most useful" is subjective.  However, we have selected fields that in our experience, strike the right balance between being useful or potentially useful in such analysis, and can also permit the database to remain as compact as possible.  We have also tried to name fields for maximum flexibility. Below are brief descriptions of each table, followed by brief descriptions of each field within that table:
 
