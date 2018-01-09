@@ -14,4 +14,3 @@ We will share instructions and code for using the database in MS Access in the n
 
 This tool will be most useful to those who need to frequently access research over a broad topic or range of topics, and might wish to follow trends in respective research domains. We hope you find it useful!  
 
-Note: Please be courteous to the Pubmed API.  We have set parameters in the querying code that meet the querying guidelines set forth by NCBI.  Please do not alter these parameters.  
